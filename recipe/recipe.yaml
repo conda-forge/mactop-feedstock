@@ -1,5 +1,5 @@
 context:
-  version: "2.1.6"
+  version: "2.1.7"
 
 package:
   name: mactop
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/metaspartan/mactop/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 5dd47033c00a56859674c149a90118ce39c7a0c5e1e30cefa714b71f943dbf47
+  sha256: 21cd5484a44b09a38af856fcd28571685c3c94eea239b107f8d4ce47dfeb54ec
   target_directory: src
 
 build:
